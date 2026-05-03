@@ -216,21 +216,9 @@ export default function Home() {
       {/* corner eye */}
       <div className="fixed top-3 right-4 z-10 text-zinc-400 text-xs flex items-center gap-2">
         <span className="opacity-60">witnessed</span>
-        <span aria-hidden className="inline-block w-5 text-center">{eyeOpen ? "👁" : "—"}</span>
       </div>
 
       {/* goose cursor follower */}
-      <div
-        className="fixed pointer-events-none z-20 text-2xl"
-        style={{
-          transform: `translate(${goose.x}px, ${goose.y}px)`,
-          transition: "transform 30ms linear",
-          textShadow: "0 0 8px rgba(255,255,255,0.15)",
-        }}
-        aria-hidden
-      >
-        🪿
-      </div>
 
       <main className="relative z-[1] flex flex-1 w-full max-w-3xl flex-col gap-8 py-16 px-6 sm:px-10">
         <header className="flex flex-col gap-2">
